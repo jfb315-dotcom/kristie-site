@@ -644,20 +644,26 @@ document.querySelectorAll('form[action*="formspree.io"]').forEach(function (f) {
 })();
 </script>
 <script>document.querySelectorAll('[data-ph]').forEach(function(e){var k=e.getAttribute('data-ph');if(k==='tel')e.href='tel:'+CELL_T;else if(k==='sms')e.href='sms:'+CELL_T;else e.textContent=CELL;});</script><script>
-/* Contact card: on iPhone/iPad, explain the Apple preview before opening it (the check mark only closes it). */
+/* Contact card: on iPhone/iPad and Android, explain the save step before opening it. */
 (function () {
   var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
-  if (!ios || !window.HTMLDialogElement) return;
+  var android = /Android/i.test(navigator.userAgent);
+  if ((!ios && !android) || !window.HTMLDialogElement) return;
+  var steps = ios
+    ? 'Your iPhone will show my contact card next. <strong style="color:#24404C">Scroll down and tap Create New Contact</strong> to save it. The check mark at the top only closes the card without saving.'
+    : 'Your phone will download my contact card. <strong style="color:#24404C">Tap Open when it appears at the bottom of the screen</strong>, then save it to your contacts. If it disappears, open it from your Downloads.';
   var d = document.createElement('dialog'); d.className = 'psheet'; d.setAttribute('aria-labelledby', 'vcTitle');
   d.innerHTML = '<button type="button" class="px" aria-label="Close">&times;</button><h3 id="vcTitle">Add Kristie to contacts</h3>' +
-    '<p class="pt">Your iPhone will show my contact card next. <strong style="color:#24404C">Scroll down and tap Create New Contact</strong> to save it. The check mark at the top only closes the card without saving.</p>' +
+    '<p class="pt">' + steps + '</p>' +
     '<a class="pgo" href="#">Open my contact card</a><a class="pask" href="#">Not now</a>';
   document.body.appendChild(d);
   var go = d.querySelector('.pgo');
   window.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href$=".vcf"]');
     if (!a || d.contains(a)) return;
-    e.preventDefault(); go.href = a.getAttribute('href'); d.showModal();
+    e.preventDefault(); go.href = a.getAttribute('href');
+    if (a.hasAttribute('download')) go.setAttribute('download', a.getAttribute('download')); else go.removeAttribute('download');
+    d.showModal();
   }, true);
   go.addEventListener('click', function () { setTimeout(function () { d.close(); }, 300); });
   d.querySelector('.px').addEventListener('click', function () { d.close(); });
