@@ -8,12 +8,12 @@
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#2E4651">
+<meta name="theme-color" content="#345A6B">
 <meta name="apple-mobile-web-app-title" content="Kristie Bruce">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<style>.safe-top{position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:#2E4651;z-index:80;pointer-events:none}body{padding-top:env(safe-area-inset-top,0px)}.fpill{top:calc(14px + env(safe-area-inset-top,0px))!important}@media (display-mode: standalone){body{padding-top:0!important}.safe-top{display:none!important}.site-head{position:sticky;top:0;z-index:70;padding-top:env(safe-area-inset-top,0px)}section,[id]{scroll-margin-top:calc(84px + env(safe-area-inset-top,0px))}}html.app body{padding-top:0!important}html.app .safe-top{display:none!important}html.app .site-head{position:sticky;top:0;z-index:70;padding-top:env(safe-area-inset-top,0px)}html.app section,html.app [id]{scroll-margin-top:calc(84px + env(safe-area-inset-top,0px))}/* 10 program tiles: two even rows of 5 on wide screens */
+<style>.safe-top{position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:#345A6B;z-index:80;pointer-events:none}body{padding-top:env(safe-area-inset-top,0px)}.fpill{top:calc(14px + env(safe-area-inset-top,0px))!important}@media (display-mode: standalone){body{padding-top:0!important}.safe-top{display:none!important}.site-head{position:sticky;top:0;z-index:70;padding-top:env(safe-area-inset-top,0px)}section,[id]{scroll-margin-top:calc(84px + env(safe-area-inset-top,0px))}}html.app body{padding-top:0!important}html.app .safe-top{display:none!important}html.app .site-head{position:sticky;top:0;z-index:70;padding-top:env(safe-area-inset-top,0px)}html.app section,html.app [id]{scroll-margin-top:calc(84px + env(safe-area-inset-top,0px))}/* 10 program tiles: two even rows of 5 on wide screens */
 @media (min-width:1100px){.loan-grid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:16px!important}.loan-card{padding:22px!important}}
 </style>
 <script>if(window.navigator.standalone===true||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches))document.documentElement.classList.add('app');</script>
@@ -31,11 +31,11 @@
 html.anim .rv{opacity:0;transform:translateY(28px);filter:blur(4px);transition:opacity .7s ease,transform .7s ease,filter .7s ease;transition-delay:var(--d,0ms)}
 html.anim .rv.in{opacity:1;transform:none;filter:none}
 .countnum{font-variant-numeric:tabular-nums}
-.fpill{position:fixed;top:14px;left:50%;z-index:60;display:flex;gap:2px;align-items:center;padding:6px;border-radius:999px;background:rgba(31,50,59,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.14);transform:translate(-50%,-150%);opacity:0;transition:transform .3s ease,opacity .3s ease;visibility:hidden}
+.fpill{position:fixed;top:14px;left:50%;z-index:60;display:flex;gap:2px;align-items:center;padding:6px;border-radius:999px;background:rgba(36,64,76,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.14);transform:translate(-50%,-150%);opacity:0;transition:transform .3s ease,opacity .3s ease;visibility:hidden}
 .fpill.show{transform:translate(-50%,0);opacity:1;visibility:visible}
 .fpill a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;color:#FFFFFF;text-decoration:none;font-family:Poppins,sans-serif;font-weight:600;font-size:14px;white-space:nowrap}
 .fpill a:hover,.fpill a.cur{background:rgba(255,255,255,.14)}
-.fpill a.ap{background:#E0DA82;color:#1F323B;margin-left:4px;padding:0 18px}
+.fpill a.ap{background:#E0DA82;color:#24404C;margin-left:4px;padding:0 18px}
 .fpill a.ap:hover{background:#ECE7A6}
 @media (max-width:899px){.fpill{display:none}}
 @media (prefers-reduced-motion:reduce){.fpill{transition:none}}
@@ -46,15 +46,15 @@ html.anim .rv.in{opacity:1;transform:none;filter:none}
 @media (max-width:640px){
   /* quote form tucked behind a button */
   #quote.qc form, #quote.qc .qnote{display:none!important}
-  .qopen{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;margin-top:22px;border:0;border-radius:999px;background:#E0DA82;color:#1F323B;font-family:Poppins,sans-serif;font-weight:700;font-size:18px;cursor:pointer}
+  .qopen{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;margin-top:22px;border:0;border-radius:999px;background:#E0DA82;color:#24404C;font-family:Poppins,sans-serif;font-weight:700;font-size:18px;cursor:pointer}
   #quote:not(.qc) .qopen{display:none}
   /* loan programs as compact tiles */
   .loan-card{padding:14px 14px 12px!important;min-height:0}
   .loan-card p,.loan-card .loan-cta{display:none!important}
   .loan-card h3{font-size:15.5px!important;margin:0!important;display:flex;justify-content:space-between;gap:6px;align-items:flex-start}
-  .loan-card h3::after{content:"\2192";color:#2E4651;flex:0 0 auto}
+  .loan-card h3::after{content:"\2192";color:#345A6B;flex:0 0 auto}
   /* agents behind one bar */
-  .mtoggle{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:56px;padding:0 20px;border:0;background:#EDF2F5;color:#1F323B;font-family:Poppins,sans-serif;font-weight:700;font-size:16px;text-align:left;cursor:pointer}
+  .mtoggle{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:56px;padding:0 20px;border:0;background:#EAF0F2;color:#24404C;font-family:Poppins,sans-serif;font-weight:700;font-size:16px;text-align:left;cursor:pointer}
   .mtoggle::after{content:"\203A";font-size:24px;transition:transform .2s}
   .mtoggle[aria-expanded="true"]::after{transform:rotate(90deg)}
   #agents.ac > div{display:none!important}
@@ -78,13 +78,13 @@ html.anim .rv.in{opacity:1;transform:none;filter:none}
   #how h3{font-size:17px!important;margin:2px 0 3px!important}
   #how h3 + p{font-size:14.5px!important;line-height:1.45!important}
 }
-.readmore{display:inline-flex;align-items:center;min-height:40px;padding:0;border:0;background:none;color:#2E4651;font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.readmore{display:inline-flex;align-items:center;min-height:40px;padding:0;border:0;background:none;color:#345A6B;font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 @media (min-width:641px){.readmore{display:none}}
 </style>
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#1F323B}
+body{margin:0;background:#24404C}
 a{color:#E0DA82}a:hover{color:#F2EEB8}
 @keyframes callpulse{0%{box-shadow:0 0 0 0 rgba(224,218,130,.75)}70%{box-shadow:0 0 0 14px rgba(224,218,130,0)}100%{box-shadow:0 0 0 0 rgba(224,218,130,0)}}
 .hdr-call{animation:callpulse 2s ease-out 1.2s 4}
@@ -92,11 +92,11 @@ a{color:#E0DA82}a:hover{color:#F2EEB8}
 @media (prefers-reduced-motion:reduce){.hdr-call,.hdr-call:hover{animation:none}}
 .hdr-pill:hover{background:rgba(255,255,255,.2)!important;border-color:#FFFFFF!important;color:#FFFFFF!important}
 @media (max-width:640px){.hdr{padding:10px 16px!important;gap:10px!important}.hdr-logo{height:46px!important}.hdr-name{font-size:15px!important;padding-left:12px!important}.hdr-nav{width:100%;gap:8px!important;font-size:14px!important}.hdr-pill{flex:1 1 0;padding:11px 8px!important;white-space:nowrap}.hdr-call{flex:1 1 100%;text-align:center;padding:12px 14px!important}.hero{padding-top:20px!important}.hero-text{padding-bottom:40px!important}}
-@media (max-width:640px){.art-desk,.sky{display:none!important}.art-phone,.sky-phone{display:block!important}.art-hero{background:radial-gradient(90% 40% at 50% 18%,rgba(255,255,255,.07) 0%,rgba(255,255,255,0) 70%),linear-gradient(180deg,#3A5562 0%,#2E4651 50%,#1F323B 100%)!important}.art-hero .hero-text{padding-bottom:150px!important}}
-.more[open] summary{color:#1F323B}
+@media (max-width:640px){.art-desk,.sky{display:none!important}.art-phone,.sky-phone{display:block!important}.art-hero{background:radial-gradient(90% 40% at 50% 18%,rgba(255,255,255,.07) 0%,rgba(255,255,255,0) 70%),linear-gradient(180deg,#3B6577 0%,#345A6B 50%,#24404C 100%)!important}.art-hero .hero-text{padding-bottom:150px!important}}
+.more[open] summary{color:#24404C}
 @media (max-width:640px){body{padding-bottom:calc(86px + env(safe-area-inset-bottom,0px))}.mbar{display:flex!important}.hdr-nav{width:auto!important;margin-left:auto}.hdr-nav a[href="#programs"],.hdr-nav a[href="https://hmsloan.com"],.hdr-nav .hdr-call{display:none!important}.hdr-nav a[href*="HMSCAL"]{flex:0 0 auto!important;padding:9px 13px!important;font-size:13px!important;min-height:26px}.hdr{flex-wrap:nowrap!important}.hdr-name{white-space:nowrap}.hero-shot{width:230px!important}.hero-arch{width:250px!important}.loan-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}.loan-card{padding:14px!important;border-radius:14px!important}.loan-ico{display:none!important}.loan-card h3{font-size:16px!important;margin:0 0 4px!important;line-height:1.25}.loan-card p{font-size:13.5px!important;line-height:1.4!important}.rev-grid{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;-webkit-overflow-scrolling:touch}.rev-card{flex:0 0 86%;scroll-snap-align:start;box-sizing:border-box}.site-foot a{display:inline-block;padding:9px 0}}
 @media (max-width:640px){.hero-photo-col{justify-content:flex-start!important;align-items:center;gap:18px;flex-basis:100%!important}.hero-arch{display:none!important}.hero-shot{width:128px!important;max-width:none!important;aspect-ratio:4/5!important;border-radius:18px!important;border:4px solid #E0DA82!important;box-shadow:0 8px 24px rgba(0,0,0,.25)!important}.hero-card{display:flex!important}.hero{padding-top:22px!important}}
-.loan-card{transition:transform .15s,box-shadow .15s}.loan-card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(31,50,59,.14)!important}
+.loan-card{transition:transform .15s,box-shadow .15s}.loan-card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(36,64,76,.14)!important}
 @media (max-width:640px){.hdr-name{display:none!important}.intro-long{display:none}.intro-short{display:inline!important}.loan-cta{font-size:13px!important;margin-top:6px!important}.agent-qr{width:130px!important;height:130px!important}}
 @keyframes applypulse{0%{box-shadow:0 0 0 0 rgba(224,218,130,.85)}22%{box-shadow:0 0 0 12px rgba(224,218,130,0)}100%{box-shadow:0 0 0 0 rgba(224,218,130,0)}}
 .mbar-apply{animation:applypulse 3s ease-out 1.5s infinite}
@@ -105,9 +105,9 @@ a{color:#E0DA82}a:hover{color:#F2EEB8}
 <script>window.CELL='423-339-8086 ext. 4';window.CELL_T='+1'+['423','339','8086'].join('')+',4';</script></head>
 <body>
 <div class="safe-top" aria-hidden="true"></div>
-<div style="font-family:'Source Sans 3',sans-serif;color:#FFFFFF;background:#1F323B">
+<div style="font-family:'Source Sans 3',sans-serif;color:#FFFFFF;background:#24404C">
 
-<div class="site-head" style="background:#2E4651;border-bottom:1px solid rgba(255,255,255,.15)">
+<div class="site-head" style="background:#345A6B;border-bottom:1px solid rgba(255,255,255,.15)">
 <header class="hdr" style="max-width:1240px;margin:0 auto;padding:12px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
 <a href="https://hmsloan.com" style="display:flex;align-items:center;gap:16px;text-decoration:none;color:#FFFFFF">
 <img src="assets/hms-logo.png" alt="Home Mortgage Solutions, LLC" class="hdr-logo" style="height:64px;width:auto;display:block">
@@ -117,21 +117,21 @@ a{color:#E0DA82}a:hover{color:#F2EEB8}
 <a href="#programs" class="hdr-pill" style="color:#FFFFFF;text-decoration:none;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.08);padding:12px 18px;border-radius:999px;text-align:center">Loans</a>
 <a href="https://jfb315-dotcom.github.io/HMSCAL/?lo=kb" class="hdr-pill" style="display:inline-flex;align-items:center;justify-content:center;gap:6px;color:#FFFFFF;text-decoration:none;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.08);padding:12px 18px;border-radius:999px;text-align:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 11h2M12 11h2M16 11v6M8 15h2M12 15h2"></path></svg>Calculator</a>
 <a href="https://hmsloan.com" class="hdr-pill" style="color:#FFFFFF;text-decoration:none;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.08);padding:12px 18px;border-radius:999px;text-align:center">Company site</a>
-<a href="#" data-ph="tel" class="hdr-call" style="color:#1F323B;background:#E0DA82;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700">Call <span data-ph="num">my cell</span></a>
+<a href="#" data-ph="tel" class="hdr-call" style="color:#24404C;background:#E0DA82;text-decoration:none;padding:12px 18px;border-radius:999px;font-weight:700">Call <span data-ph="num">my cell</span></a>
 </nav>
 </header>
 </div>
 
-<section class="art-hero" style="position:relative;overflow:hidden;background:radial-gradient(70% 90% at 78% 30%,rgba(255,255,255,.06) 0%,rgba(255,255,255,0) 60%),linear-gradient(160deg,#3A5562 0%,#2E4651 45%,#1F323B 100%)">
-<svg class="sky-phone" aria-hidden="true" viewBox="0 0 390 150" preserveAspectRatio="xMidYMax slice" style="position:absolute;left:0;right:0;bottom:0;width:100%;height:150px;pointer-events:none;display:none"><path fill="#3A5562" opacity=".6" d="M0 150V96l34-22 34 22V80l46-30 46 30v-8l28-18 28 18v22l38-26 22 14V58h12v18l34 22V78l40-26 28 18V150z"/><path fill="#273D47" opacity=".8" d="M0 150v-24l52-32 52 32v-10l40-24 40 24v14l64-40 64 40v-8l39-24 39 24V150z"/></svg>
-<svg class="sky" aria-hidden="true" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMax slice" style="position:absolute;left:0;right:0;bottom:0;width:100%;height:200px;pointer-events:none"><path fill="#3A5562" opacity=".55" d="M0 200V150l60-34 60 34v-22l90-58 90 58v-10l50-30 50 30v40l70-46 40 26V92l20 0v26l60 40v-28l110-70 110 70v20l50-28 50 28v-36l80-52 80 52v30l60-36 60 36V120l70-44 70 44v26l60-30 60 30V200z"/><path fill="#273D47" opacity=".75" d="M0 200v-30l90-50 90 50v-14l70-40 70 40v20l120-72 120 72v-12l60-34 60 34v18l100-60 100 60v-8l70-40 70 40v22l90-54 90 54V200z"/></svg>
+<section class="art-hero" style="position:relative;overflow:hidden;background:radial-gradient(70% 90% at 78% 30%,rgba(255,255,255,.06) 0%,rgba(255,255,255,0) 60%),linear-gradient(160deg,#3B6577 0%,#345A6B 45%,#24404C 100%)">
+<svg class="sky-phone" aria-hidden="true" viewBox="0 0 390 150" preserveAspectRatio="xMidYMax slice" style="position:absolute;left:0;right:0;bottom:0;width:100%;height:150px;pointer-events:none;display:none"><path fill="#3E6577" opacity=".6" d="M0 150V96l34-22 34 22V80l46-30 46 30v-8l28-18 28 18v22l38-26 22 14V58h12v18l34 22V78l40-26 28 18V150z"/><path fill="#2E4F5E" opacity=".8" d="M0 150v-24l52-32 52 32v-10l40-24 40 24v14l64-40 64 40v-8l39-24 39 24V150z"/></svg>
+<svg class="sky" aria-hidden="true" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMax slice" style="position:absolute;left:0;right:0;bottom:0;width:100%;height:200px;pointer-events:none"><path fill="#3E6577" opacity=".55" d="M0 200V150l60-34 60 34v-22l90-58 90 58v-10l50-30 50 30v40l70-46 40 26V92l20 0v26l60 40v-28l110-70 110 70v20l50-28 50 28v-36l80-52 80 52v30l60-36 60 36V120l70-44 70 44v26l60-30 60 30V200z"/><path fill="#2E4F5E" opacity=".75" d="M0 200v-30l90-50 90 50v-14l70-40 70 40v20l120-72 120 72v-12l60-34 60 34v18l100-60 100 60v-8l70-40 70 40v22l90-54 90 54V200z"/></svg>
 <div class="hero" style="position:relative;max-width:1140px;margin:0 auto;padding:40px 24px 0;display:flex;flex-wrap:wrap-reverse;justify-content:center;gap:24px 64px;align-items:flex-end">
 <div class="hero-text" style="flex:1 1 420px;max-width:620px;min-width:0;padding-bottom:56px">
 <p style="margin:0 0 14px;font-weight:600;font-size:18px;color:#E0DA82">Serving Cleveland and all of Tennessee</p>
 <h1 style="margin:0 0 20px;font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(42px,11vw,64px);line-height:1.02;letter-spacing:-.02em">Let's get you<br><span style="color:#E0DA82">home.</span></h1>
 <p style="margin:0 0 28px;font-size:20px;line-height:1.5;color:#E6ECEF;max-width:520px"><span class="intro-long">25 years in mortgages, 15 with Home Mortgage Solutions. Local lender, wholesale options, and plain answers from application to closing.</span><span class="intro-short" style="display:none">25 years in the mortgage business, 15 with Home Mortgage Solutions. Local lender, wholesale options, one loan built around you.</span></p>
 <div style="display:flex;flex-wrap:wrap;gap:14px">
-<a href="https://kristiebruce.zipforhome.com/LoanApplication/Contact?IsStart=Y" style="text-decoration:none;background:#E0DA82;color:#1F323B;font-family:Poppins,sans-serif;font-weight:700;font-size:18px;padding:18px 32px;border-radius:999px">Apply in 5 minutes</a>
+<a href="https://kristiebruce.zipforhome.com/LoanApplication/Contact?IsStart=Y" style="text-decoration:none;background:#E0DA82;color:#24404C;font-family:Poppins,sans-serif;font-weight:700;font-size:18px;padding:18px 32px;border-radius:999px">Apply in 5 minutes</a>
 <a href="https://jfb315-dotcom.github.io/HMSCAL/?lo=kb" style="display:inline-flex;align-items:center;gap:8px;align-self:center;text-decoration:none;border:1.5px solid rgba(255,255,255,.7);color:#FFFFFF;font-weight:700;font-size:15px;padding:11px 18px;border-radius:999px;min-height:22px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M8 7h8M8 11h2M12 11h2M16 11v6M8 15h2M12 15h2"></path></svg> Payment calculator</a>
 
 </div>
@@ -150,7 +150,7 @@ a{color:#E0DA82}a:hover{color:#F2EEB8}
 </div>
 </section>
 
-<section style="background:#E0DA82;color:#1F323B">
+<section style="background:#E0DA82;color:#24404C">
 <div style="max-width:1240px;margin:0 auto;padding:26px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:18px;text-align:center">
 <div><strong style="display:block;font-family:Poppins,sans-serif;font-size:clamp(28px,7vw,36px);font-weight:800">25</strong><span style="font-weight:600">Years in mortgages</span></div>
 <div><strong style="display:block;font-family:Poppins,sans-serif;font-size:clamp(28px,7vw,36px);font-weight:800">Local</strong><span style="font-weight:600">Cleveland, TN office</span></div>
@@ -162,8 +162,8 @@ a{color:#E0DA82}a:hover{color:#F2EEB8}
 <section id="about" style="background:#FFFFFF;color:#2E3A40">
 <div style="max-width:1240px;margin:0 auto;padding:64px 24px;display:flex;flex-wrap:wrap;gap:24px 56px;align-items:flex-start">
 <div style="flex:1 1 280px;min-width:0">
-<p style="margin:0 0 10px;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#2E4651">About Kristie</p>
-<h2 style="margin:0;font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(28px,6.5vw,40px);color:#1F323B;line-height:1.15">A local loan officer who picks up the phone.</h2>
+<p style="margin:0 0 10px;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#345A6B">About Kristie</p>
+<h2 style="margin:0;font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(28px,6.5vw,40px);color:#24404C;line-height:1.15">A local loan officer who picks up the phone.</h2>
 </div>
 <div style="flex:2 1 460px;min-width:0;font-size:18px;line-height:1.65">
 <p style="margin:0 0 18px">I've worked in the mortgage business for 25 years, the last 15 with Home Mortgage Solutions, LLC. We're a local Cleveland lender that also works through wholesale lending channels, so I can compare options across lenders and find the loan that fits you.</p>
@@ -173,78 +173,78 @@ a{color:#E0DA82}a:hover{color:#F2EEB8}
 </section>
 <section id="programs" style="background:#F5F5F5;color:#2E3A40">
 <div style="max-width:1240px;margin:0 auto;padding:64px 24px">
-<h2 style="margin:0 0 8px;font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(28px,6.5vw,40px);color:#1F323B;line-height:1.15">Whatever your situation, there's a loan for it.</h2>
+<h2 style="margin:0 0 8px;font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(28px,6.5vw,40px);color:#24404C;line-height:1.15">Whatever your situation, there's a loan for it.</h2>
 <p style="margin:0 0 32px;font-size:18px;color:#546E7A">First home, bigger home, cash out, or retirement. Tap one to apply or ask a question.</p>
 <div class="loan-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px">
 
-<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="Conventional" aria-label="Conventional: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(31,50,59,.08)">
-<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#2E4651;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
-<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">Conventional</h3>
+<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="Conventional" aria-label="Conventional: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(36,64,76,.08)">
+<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#345A6B;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
+<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">Conventional</h3>
 <p style="margin:0;font-size:16px;line-height:1.5;color:#546E7A">Low down payment options for qualified buyers. Mortgage insurance can come off as you build equity.</p>
-<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#2E4651">Apply or ask a question →</span>
+<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#345A6B">Apply or ask a question →</span>
 </a>
 
-<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="FHA" aria-label="FHA: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(31,50,59,.08)">
-<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#2E4651;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
-<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">FHA</h3>
+<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="FHA" aria-label="FHA: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(36,64,76,.08)">
+<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#345A6B;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
+<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">FHA</h3>
 <p style="margin:0;font-size:16px;line-height:1.5;color:#546E7A">Flexible credit and a low down payment. Great for first-time buyers.</p>
-<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#2E4651">Apply or ask a question →</span>
+<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#345A6B">Apply or ask a question →</span>
 </a>
 
-<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="VA" aria-label="VA: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(31,50,59,.08)">
-<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#2E4651;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
-<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">VA</h3>
+<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="VA" aria-label="VA: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(36,64,76,.08)">
+<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#345A6B;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
+<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">VA</h3>
 <p style="margin:0;font-size:16px;line-height:1.5;color:#546E7A">For eligible veterans and service members, with no monthly mortgage insurance.</p>
-<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#2E4651">Apply or ask a question →</span>
+<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#345A6B">Apply or ask a question →</span>
 </a>
 
-<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="USDA" aria-label="USDA: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(31,50,59,.08)">
-<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#2E4651;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
-<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">USDA</h3>
+<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="USDA" aria-label="USDA: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(36,64,76,.08)">
+<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#345A6B;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
+<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">USDA</h3>
 <p style="margin:0;font-size:16px;line-height:1.5;color:#546E7A">For eligible buyers and homes in qualifying rural and suburban areas.</p>
-<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#2E4651">Apply or ask a question →</span>
+<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#345A6B">Apply or ask a question →</span>
 </a>
 
-<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="Jumbo" aria-label="Jumbo: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(31,50,59,.08)">
-<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#2E4651;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
-<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">Jumbo</h3>
+<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="Jumbo" aria-label="Jumbo: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(36,64,76,.08)">
+<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#345A6B;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
+<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">Jumbo</h3>
 <p style="margin:0;font-size:16px;line-height:1.5;color:#546E7A">For higher-priced homes above conforming loan limits.</p>
-<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#2E4651">Apply or ask a question →</span>
+<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#345A6B">Apply or ask a question →</span>
 </a>
 
-<a href="#quote" class="loan-card" data-goal="Reverse mortgage" data-program="Reverse mortgage (HECM)" aria-label="Reverse mortgage (HECM): apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(31,50,59,.08)">
-<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#2E4651;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
-<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">Reverse mortgage (HECM)</h3>
+<a href="#quote" class="loan-card" data-goal="Reverse mortgage" data-program="Reverse mortgage (HECM)" aria-label="Reverse mortgage (HECM): apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(36,64,76,.08)">
+<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#345A6B;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
+<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">Reverse mortgage (HECM)</h3>
 <p style="margin:0;font-size:16px;line-height:1.5;color:#546E7A">Homeowners 62+ can turn home equity into cash. No monthly mortgage payment required; taxes, insurance and upkeep still apply.</p>
-<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#2E4651">Apply or ask a question →</span>
+<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#345A6B">Apply or ask a question →</span>
 </a>
 
-<a href="#quote" class="loan-card" data-goal="Cash out / HELOC" data-program="HELOC" aria-label="HELOC: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(31,50,59,.08)">
-<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#2E4651;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
-<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">HELOC</h3>
+<a href="#quote" class="loan-card" data-goal="Cash out / HELOC" data-program="HELOC" aria-label="HELOC: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(36,64,76,.08)">
+<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#345A6B;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
+<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">HELOC</h3>
 <p style="margin:0;font-size:16px;line-height:1.5;color:#546E7A">First or second lien lines of credit for projects, payoff or a cushion.</p>
-<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#2E4651">Apply or ask a question →</span>
+<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#345A6B">Apply or ask a question →</span>
 </a>
 
-<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="THDA Great Choice &amp; down payment assistance" aria-label="THDA Great Choice and down payment assistance: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(31,50,59,.08)">
-<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#2E4651;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
-<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">THDA &amp; down payment help</h3>
+<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="THDA Great Choice &amp; down payment assistance" aria-label="THDA Great Choice and down payment assistance: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(36,64,76,.08)">
+<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#345A6B;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
+<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">THDA &amp; down payment help</h3>
 <p style="margin:0;font-size:16px;line-height:1.5;color:#546E7A">Great Choice loans with Great Choice Plus help toward down payment and closing costs, through a THDA-approved partner lender. Income and price limits apply; homebuyer education required.</p>
-<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#2E4651">Apply or ask a question →</span>
+<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#345A6B">Apply or ask a question →</span>
 </a>
 
-<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="Non-QM" aria-label="Non-QM: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(31,50,59,.08)">
-<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#2E4651;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
-<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">Non-QM</h3>
+<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="Non-QM" aria-label="Non-QM: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(36,64,76,.08)">
+<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#345A6B;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
+<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">Non-QM</h3>
 <p style="margin:0;font-size:16px;line-height:1.5;color:#546E7A">Self-employed, bank-statement and investor loans when a standard loan doesn't fit.</p>
-<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#2E4651">Apply or ask a question →</span>
+<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#345A6B">Apply or ask a question →</span>
 </a>
 
-<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="Hard money" aria-label="Hard money: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(31,50,59,.08)">
-<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#2E4651;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
-<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">Hard money</h3>
+<a href="#quote" class="loan-card" data-goal="Buy a home" data-program="Hard money" aria-label="Hard money: apply or ask a question" style="display:block;text-decoration:none;color:inherit;background:#FFFFFF;border-radius:18px;padding:26px;box-shadow:0 6px 20px rgba(36,64,76,.08)">
+<span class="loan-ico" style="display:inline-flex;width:44px;height:44px;border-radius:12px;background:#345A6B;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E0DA82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"></path><path d="M6 10v9h12v-9"></path></svg></span>
+<h3 style="margin:14px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">Hard money</h3>
 <p style="margin:0;font-size:16px;line-height:1.5;color:#546E7A">Short-term, asset-based loans for investors, flips and quick closings.</p>
-<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#2E4651">Apply or ask a question →</span>
+<span class="loan-cta" style="display:inline-block;margin-top:10px;font-weight:700;font-size:14px;color:#345A6B">Apply or ask a question →</span>
 </a>
 
 </div>
@@ -253,17 +253,17 @@ a{color:#E0DA82}a:hover{color:#F2EEB8}
 
 <section id="how" style="background:#FFFFFF;color:#2E3A40">
 <div style="max-width:1240px;margin:0 auto;padding:64px 24px">
-<h2 style="margin:0 0 28px;font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(28px,6.5vw,40px);color:#1F323B;line-height:1.15">How it works</h2>
+<h2 style="margin:0 0 28px;font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(28px,6.5vw,40px);color:#24404C;line-height:1.15">How it works</h2>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px">
-<div style="display:flex;gap:16px;align-items:flex-start"><span style="flex:0 0 auto;display:inline-flex;width:48px;height:48px;border-radius:50%;background:#E0DA82;color:#1F323B;font-family:Poppins,sans-serif;font-weight:800;font-size:20px;align-items:center;justify-content:center">1</span><div><h3 style="margin:4px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">Talk to me</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#546E7A">Call me at the office, or send the question form. We go over your goals, budget and which programs fit.</p></div></div>
-<div style="display:flex;gap:16px;align-items:flex-start"><span style="flex:0 0 auto;display:inline-flex;width:48px;height:48px;border-radius:50%;background:#E0DA82;color:#1F323B;font-family:Poppins,sans-serif;font-weight:800;font-size:20px;align-items:center;justify-content:center">2</span><div><h3 style="margin:4px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">Apply securely online</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#546E7A">Fill out the application from your phone in about 5 minutes. If you qualify, I get you a pre-approval letter to shop with.</p></div></div>
-<div style="display:flex;gap:16px;align-items:flex-start"><span style="flex:0 0 auto;display:inline-flex;width:48px;height:48px;border-radius:50%;background:#E0DA82;color:#1F323B;font-family:Poppins,sans-serif;font-weight:800;font-size:20px;align-items:center;justify-content:center">3</span><div><h3 style="margin:4px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#1F323B">Close with confidence</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#546E7A">I keep you, your agent and the title company updated from contract to keys.</p></div></div>
+<div style="display:flex;gap:16px;align-items:flex-start"><span style="flex:0 0 auto;display:inline-flex;width:48px;height:48px;border-radius:50%;background:#E0DA82;color:#24404C;font-family:Poppins,sans-serif;font-weight:800;font-size:20px;align-items:center;justify-content:center">1</span><div><h3 style="margin:4px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">Talk to me</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#546E7A">Call me at the office, or send the question form. We go over your goals, budget and which programs fit.</p></div></div>
+<div style="display:flex;gap:16px;align-items:flex-start"><span style="flex:0 0 auto;display:inline-flex;width:48px;height:48px;border-radius:50%;background:#E0DA82;color:#24404C;font-family:Poppins,sans-serif;font-weight:800;font-size:20px;align-items:center;justify-content:center">2</span><div><h3 style="margin:4px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">Apply securely online</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#546E7A">Fill out the application from your phone in about 5 minutes. If you qualify, I get you a pre-approval letter to shop with.</p></div></div>
+<div style="display:flex;gap:16px;align-items:flex-start"><span style="flex:0 0 auto;display:inline-flex;width:48px;height:48px;border-radius:50%;background:#E0DA82;color:#24404C;font-family:Poppins,sans-serif;font-weight:800;font-size:20px;align-items:center;justify-content:center">3</span><div><h3 style="margin:4px 0 6px;font-family:Poppins,sans-serif;font-weight:600;font-size:20px;color:#24404C">Close with confidence</h3><p style="margin:0;font-size:16px;line-height:1.55;color:#546E7A">I keep you, your agent and the title company updated from contract to keys.</p></div></div>
 </div>
 </div>
 </section>
-<section id="quote" style="position:relative;overflow:hidden;background:radial-gradient(60% 80% at 20% 30%,rgba(255,255,255,.05) 0%,rgba(255,255,255,0) 60%),linear-gradient(200deg,#3A5562 0%,#2E4651 45%,#1F323B 100%)">
-<svg class="sky-phone" aria-hidden="true" viewBox="0 0 390 150" preserveAspectRatio="xMidYMax slice" style="position:absolute;left:0;right:0;bottom:0;width:100%;height:150px;pointer-events:none;display:none"><path fill="#3A5562" opacity=".6" d="M0 150V96l34-22 34 22V80l46-30 46 30v-8l28-18 28 18v22l38-26 22 14V58h12v18l34 22V78l40-26 28 18V150z"/><path fill="#273D47" opacity=".8" d="M0 150v-24l52-32 52 32v-10l40-24 40 24v14l64-40 64 40v-8l39-24 39 24V150z"/></svg>
-<svg class="sky" aria-hidden="true" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMax slice" style="position:absolute;left:0;right:0;bottom:0;width:100%;height:200px;pointer-events:none"><path fill="#3A5562" opacity=".55" d="M0 200V150l60-34 60 34v-22l90-58 90 58v-10l50-30 50 30v40l70-46 40 26V92l20 0v26l60 40v-28l110-70 110 70v20l50-28 50 28v-36l80-52 80 52v30l60-36 60 36V120l70-44 70 44v26l60-30 60 30V200z"/><path fill="#273D47" opacity=".75" d="M0 200v-30l90-50 90 50v-14l70-40 70 40v20l120-72 120 72v-12l60-34 60 34v18l100-60 100 60v-8l70-40 70 40v22l90-54 90 54V200z"/></svg>
+<section id="quote" style="position:relative;overflow:hidden;background:radial-gradient(60% 80% at 20% 30%,rgba(255,255,255,.05) 0%,rgba(255,255,255,0) 60%),linear-gradient(200deg,#3B6577 0%,#345A6B 45%,#24404C 100%)">
+<svg class="sky-phone" aria-hidden="true" viewBox="0 0 390 150" preserveAspectRatio="xMidYMax slice" style="position:absolute;left:0;right:0;bottom:0;width:100%;height:150px;pointer-events:none;display:none"><path fill="#3E6577" opacity=".6" d="M0 150V96l34-22 34 22V80l46-30 46 30v-8l28-18 28 18v22l38-26 22 14V58h12v18l34 22V78l40-26 28 18V150z"/><path fill="#2E4F5E" opacity=".8" d="M0 150v-24l52-32 52 32v-10l40-24 40 24v14l64-40 64 40v-8l39-24 39 24V150z"/></svg>
+<svg class="sky" aria-hidden="true" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMax slice" style="position:absolute;left:0;right:0;bottom:0;width:100%;height:200px;pointer-events:none"><path fill="#3E6577" opacity=".55" d="M0 200V150l60-34 60 34v-22l90-58 90 58v-10l50-30 50 30v40l70-46 40 26V92l20 0v26l60 40v-28l110-70 110 70v20l50-28 50 28v-36l80-52 80 52v30l60-36 60 36V120l70-44 70 44v26l60-30 60 30V200z"/><path fill="#2E4F5E" opacity=".75" d="M0 200v-30l90-50 90 50v-14l70-40 70 40v20l120-72 120 72v-12l60-34 60 34v18l100-60 100 60v-8l70-40 70 40v22l90-54 90 54V200z"/></svg>
 <div style="position:relative;max-width:1240px;margin:0 auto;padding:64px 24px 150px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
 <div style="flex:1 1 380px;min-width:0">
 <h2 style="margin:0 0 12px;font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(28px,6.5vw,40px);line-height:1.15">Apply now, or ask me first</h2>
@@ -284,7 +284,7 @@ a{color:#E0DA82}a:hover{color:#F2EEB8}
 </div>
 </fieldset>
 <details class="more" style="grid-column:1/-1;border:1px solid #C5CFDC;border-radius:12px;padding:0 14px">
-<summary style="cursor:pointer;padding:14px 0;font-weight:700;font-size:15px;color:#2E4651;min-height:20px">+ Add details for a more accurate quote <span style="font-weight:400;color:#6B7B83">(optional)</span></summary>
+<summary style="cursor:pointer;padding:14px 0;font-weight:700;font-size:15px;color:#345A6B;min-height:20px">+ Add details for a more accurate quote <span style="font-weight:400;color:#6B7B83">(optional)</span></summary>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;padding:4px 0 16px">
 <label style="display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14px"><span>Home price or value <span style="font-weight:400;color:#6B7B83">(optional)</span></span><select name="price_range" style="font:inherit;font-size:16px;padding:12px;border:1px solid #C5CFDC;border-radius:10px;background:#FFFFFF;color:#2E3A40"><option value="">Choose one</option><option>Under $200k</option><option>$200k–$300k</option><option>$300k–$400k</option><option>$400k–$550k</option><option>$550k–$750k</option><option>Over $750k</option></select></label>
 <label style="display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14px"><span>Down payment <span style="font-weight:400;color:#6B7B83">(optional)</span></span><select name="down_payment" style="font:inherit;font-size:16px;padding:12px;border:1px solid #C5CFDC;border-radius:10px;background:#FFFFFF;color:#2E3A40"><option value="">Choose one</option><option>None (VA or USDA)</option><option>Under 5%</option><option>5%–10%</option><option>10%–20%</option><option>20% or more</option><option>Refinancing / not sure</option></select></label>
@@ -293,24 +293,24 @@ a{color:#E0DA82}a:hover{color:#F2EEB8}
 <label style="display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14px"><span>Timeline <span style="font-weight:400;color:#6B7B83">(optional)</span></span><select name="timeline" style="font:inherit;font-size:16px;padding:12px;border:1px solid #C5CFDC;border-radius:10px;background:#FFFFFF;color:#2E3A40"><option value="">Choose one</option><option>Ready now</option><option>1–3 months</option><option>3–6 months</option><option>Just exploring</option></select></label>
 </div>
 </details>
-<label style="grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.45;color:#546E7A"><input type="checkbox" name="sms_consent" value="yes" style="width:20px;height:20px;margin:1px 0 0;flex:0 0 auto">I agree to receive calls and texts from Home Mortgage Solutions, LLC about my loan inquiry. Consent isn't required to get a quote. Msg &amp; data rates may apply. Reply STOP to opt out. See our <a href="https://www.hmsloan.com/sms-privacy-policy" style="color:#2E4651">SMS privacy policy</a>.</label>
+<label style="grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.45;color:#546E7A"><input type="checkbox" name="sms_consent" value="yes" style="width:20px;height:20px;margin:1px 0 0;flex:0 0 auto">I agree to receive calls and texts from Home Mortgage Solutions, LLC about my loan inquiry. Consent isn't required to get a quote. Msg &amp; data rates may apply. Reply STOP to opt out. See our <a href="https://www.hmsloan.com/sms-privacy-policy" style="color:#345A6B">SMS privacy policy</a>.</label>
 <input type="hidden" name="program" id="programField" value="">
-<p id="programNote" hidden style="grid-column:1/-1;margin:0;padding:10px 14px;border-radius:10px;background:#F4F1DC;color:#1F323B;font-weight:700;font-size:15px"></p>
+<p id="programNote" hidden style="grid-column:1/-1;margin:0;padding:10px 14px;border-radius:10px;background:#F4F1DC;color:#24404C;font-weight:700;font-size:15px"></p>
 <input type="hidden" name="_subject" value="New quote request from kristie.hmsloan.com">
 <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
-<button type="submit" style="grid-column:1/-1;background:#1F323B;color:#FFFFFF;border:0;border-radius:999px;padding:16px;font-family:Poppins,sans-serif;font-weight:700;font-size:17px;cursor:pointer">Send my question</button>
+<button type="submit" style="grid-column:1/-1;background:#24404C;color:#FFFFFF;border:0;border-radius:999px;padding:16px;font-family:Poppins,sans-serif;font-weight:700;font-size:17px;cursor:pointer">Send my question</button>
 </form>
 </div>
 </section>
 
-<section id="reviews" aria-label="Google rating" style="background:#E0DA82;color:#1F323B">
+<section id="reviews" aria-label="Google rating" style="background:#E0DA82;color:#24404C">
 <div style="max-width:1240px;margin:0 auto;padding:22px 24px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:center;text-align:center">
 <span style="font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(30px,7vw,40px);line-height:1">5.0</span>
-<span style="font-size:26px;letter-spacing:4px;line-height:1;color:#1F323B" aria-label="5 out of 5 stars">★★★★★</span>
+<span style="font-size:26px;letter-spacing:4px;line-height:1;color:#24404C" aria-label="5 out of 5 stars">★★★★★</span>
 <span style="font-family:Poppins,sans-serif;font-weight:600;font-size:clamp(17px,4.5vw,20px)">Home Mortgage Solutions, average of 131 Google reviews</span>
 <span style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
-<a href="https://search.google.com/local/reviews?placeid=ChIJXSkHWTkpXogRoGsXeG-dumQ" target="_blank" rel="noopener" style="text-decoration:none;background:#1F323B;color:#FFFFFF;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px">Read all reviews</a>
-<a href="https://search.google.com/local/writereview?placeid=ChIJXSkHWTkpXogRoGsXeG-dumQ" target="_blank" rel="noopener" style="text-decoration:none;border:2px solid #1F323B;color:#1F323B;font-weight:700;font-size:15px;padding:10px 18px;border-radius:999px">Leave a review</a>
+<a href="https://search.google.com/local/reviews?placeid=ChIJXSkHWTkpXogRoGsXeG-dumQ" target="_blank" rel="noopener" style="text-decoration:none;background:#24404C;color:#FFFFFF;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px">Read all reviews</a>
+<a href="https://search.google.com/local/writereview?placeid=ChIJXSkHWTkpXogRoGsXeG-dumQ" target="_blank" rel="noopener" style="text-decoration:none;border:2px solid #24404C;color:#24404C;font-weight:700;font-size:15px;padding:10px 18px;border-radius:999px">Leave a review</a>
 </span>
 </div>
 </section>
@@ -320,47 +320,47 @@ a{color:#E0DA82}a:hover{color:#F2EEB8}
 <figure class="rev-card" style="margin:0;background:#FFFFFF;border-radius:18px;padding:26px">
 <div style="color:#8F8830;font-size:20px;letter-spacing:3px" aria-label="5 out of 5 stars">★★★★★</div>
 <blockquote style="margin:10px 0 14px;font-size:18px;line-height:1.55">“Working with Kristie Bruce at Home Mortgage Solutions was genuinely an enjoyable experience. Our very first conversation, I walked away feeling like I’d known her for years, she instantly made me feel like family… Her communication was outstanding, and everything went so smoothly that I kept thinking, ‘There’s no way buying a home could really be this easy!’”</blockquote>
-<figcaption style="font-weight:700;color:#1F323B">Adafo · Google review</figcaption>
+<figcaption style="font-weight:700;color:#24404C">Adafo · Google review</figcaption>
 </figure>
 <figure class="rev-card" style="margin:0;background:#FFFFFF;border-radius:18px;padding:26px">
 <div style="color:#8F8830;font-size:20px;letter-spacing:3px" aria-label="5 out of 5 stars">★★★★★</div>
 <blockquote style="margin:10px 0 14px;font-size:18px;line-height:1.55">“Kristie Bruce is absolutely phenomenal! She was so communicative throughout the whole process and gladly answered every question I had! I cannot thank her enough and I HIGHLY recommend her! 1000/10 ⭐️”</blockquote>
-<figcaption style="font-weight:700;color:#1F323B">Rylee M. · Google review</figcaption>
+<figcaption style="font-weight:700;color:#24404C">Rylee M. · Google review</figcaption>
 </figure>
 <figure class="rev-card" style="margin:0;background:#FFFFFF;border-radius:18px;padding:26px">
 <div style="color:#8F8830;font-size:20px;letter-spacing:3px" aria-label="5 out of 5 stars">★★★★★</div>
 <blockquote style="margin:10px 0 14px;font-size:18px;line-height:1.55">“I recently had the pleasure of working with Kristie for my mortgage needs, and I can’t express enough how fantastic the experience was! From the very first meeting, Kristie was incredibly knowledgeable, professional, and attentive. She took the time to explain every step of the process, ensuring I felt comfortable and informed throughout… I highly recommend Kristie to anyone looking for a reliable and skilled mortgage lender.”</blockquote>
-<figcaption style="font-weight:700;color:#1F323B">Austin C. · Google review</figcaption>
+<figcaption style="font-weight:700;color:#24404C">Austin C. · Google review</figcaption>
 </figure>
 </div>
 </section>
 
-<section id="agents" style="background:#EDF2F5;color:#2E3A40">
+<section id="agents" style="background:#EAF0F2;color:#2E3A40">
 <div style="max-width:1240px;margin:0 auto;padding:64px 24px;display:flex;flex-wrap:wrap;gap:32px 48px;align-items:center">
 <div style="flex:999 1 460px;min-width:0">
-<p style="margin:0 0 8px;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#2E4651">For real estate agents</p>
-<h2 style="margin:0 0 12px;font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(28px,6.5vw,40px);color:#1F323B;line-height:1.15">Send your buyers my page or my calculator</h2>
+<p style="margin:0 0 8px;font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#345A6B">For real estate agents</p>
+<h2 style="margin:0 0 12px;font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(28px,6.5vw,40px);color:#24404C;line-height:1.15">Send your buyers my page or my calculator</h2>
 <p style="margin:0 0 22px;font-size:17px;line-height:1.55;color:#546E7A">My page has everything: the 5-minute application, the payment calculator, reviews and a way to ask me questions. The calculator link is handy for a specific listing. Use the QR codes on flyers and open-house sign-in sheets.</p>
 <div style="display:flex;flex-wrap:wrap;gap:12px">
-<a href="sms:?&amp;body=Here%27s%20my%20lender%20Kristie%20Bruce%27s%20page.%20Check%20payments%20with%20her%20calculator%20or%20apply%20in%20about%205%20minutes%3A%20https%3A%2F%2Fkristie.hmsloan.com" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;font-family:Poppins,sans-serif;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;border:0;background:#2E4651;color:#FFFFFF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg>Text my page to a buyer</a>
-<button type="button" data-copy="https://kristie.hmsloan.com" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;font-family:Poppins,sans-serif;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;background:transparent;border:1.5px solid #2E4651;color:#2E4651"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><span class="lbl">Copy page link</span></button>
-<button type="button" data-copy="https://jfb315-dotcom.github.io/HMSCAL/?lo=kb" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;font-family:Poppins,sans-serif;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;background:transparent;border:1.5px solid #2E4651;color:#2E4651"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><span class="lbl">Copy calculator link</span></button>
+<a href="sms:?&amp;body=Here%27s%20my%20lender%20Kristie%20Bruce%27s%20page.%20Check%20payments%20with%20her%20calculator%20or%20apply%20in%20about%205%20minutes%3A%20https%3A%2F%2Fkristie.hmsloan.com" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;font-family:Poppins,sans-serif;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;border:0;background:#345A6B;color:#FFFFFF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"></path></svg>Text my page to a buyer</a>
+<button type="button" data-copy="https://kristie.hmsloan.com" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;font-family:Poppins,sans-serif;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;background:transparent;border:1.5px solid #345A6B;color:#345A6B"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><span class="lbl">Copy page link</span></button>
+<button type="button" data-copy="https://jfb315-dotcom.github.io/HMSCAL/?lo=kb" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;font-family:Poppins,sans-serif;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;background:transparent;border:1.5px solid #345A6B;color:#345A6B"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><span class="lbl">Copy calculator link</span></button>
 </div>
 <div style="margin-top:22px;background:#FFFFFF;border-radius:18px;padding:20px 22px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px">
 <div style="flex:1 1 260px;min-width:0">
-<h3 style="margin:0 0 4px;font-family:Poppins,sans-serif;font-weight:700;font-size:19px;color:#1F323B">Free listing flyers and social posts</h3>
+<h3 style="margin:0 0 4px;font-family:Poppins,sans-serif;font-weight:700;font-size:19px;color:#24404C">Free listing flyers and social posts</h3>
 <p style="margin:0;font-size:16px;line-height:1.5;color:#546E7A">Make printable flyers and Facebook and Instagram posts for your listings with FlyerGen. My contact info, NMLS numbers and Equal Housing Opportunity are added for you.</p>
 </div>
-<a href="https://jfb315-dotcom.github.io/flyer/?lo=kb" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:#E0DA82;color:#1F323B;font-family:Poppins,sans-serif;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap">Open FlyerGen</a>
+<a href="https://jfb315-dotcom.github.io/flyer/?lo=kb" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;background:#E0DA82;color:#24404C;font-family:Poppins,sans-serif;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap">Open FlyerGen</a>
 </div>
 </div>
 <div style="flex:1 1 360px;display:flex;flex-wrap:wrap;justify-content:center;gap:24px">
-<figure style="margin:0;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center"><img src="assets/qr-site.png" alt="QR code that opens Kristie Bruce's page" class="agent-qr" style="width:160px;height:160px;border-radius:14px;background:#FFFFFF;padding:10px;box-shadow:0 6px 20px rgba(31,50,59,.12)"><figcaption style="font-size:15px;font-weight:700;color:#1F323B">Scan for my page</figcaption><a href="assets/qr-site.png" download="Kristie-Bruce-page-QR.png" style="display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid #2E4651;color:#2E4651;text-decoration:none;font-weight:700;font-size:14px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 21h14"></path></svg>Download</a></figure>
-<figure style="margin:0;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center"><img src="assets/qr-calculator.png" alt="QR code that opens Kristie Bruce's payment calculator" class="agent-qr" style="width:160px;height:160px;border-radius:14px;background:#FFFFFF;padding:10px;box-shadow:0 6px 20px rgba(31,50,59,.12)"><figcaption style="font-size:15px;font-weight:700;color:#1F323B">Scan for the calculator</figcaption><a href="assets/qr-calculator.png" download="Kristie-Bruce-calculator-QR.png" style="display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid #2E4651;color:#2E4651;text-decoration:none;font-weight:700;font-size:14px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 21h14"></path></svg>Download</a></figure>
+<figure style="margin:0;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center"><img src="assets/qr-site.png" alt="QR code that opens Kristie Bruce's page" class="agent-qr" style="width:160px;height:160px;border-radius:14px;background:#FFFFFF;padding:10px;box-shadow:0 6px 20px rgba(36,64,76,.12)"><figcaption style="font-size:15px;font-weight:700;color:#24404C">Scan for my page</figcaption><a href="assets/qr-site.png" download="Kristie-Bruce-page-QR.png" style="display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid #345A6B;color:#345A6B;text-decoration:none;font-weight:700;font-size:14px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 21h14"></path></svg>Download</a></figure>
+<figure style="margin:0;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center"><img src="assets/qr-calculator.png" alt="QR code that opens Kristie Bruce's payment calculator" class="agent-qr" style="width:160px;height:160px;border-radius:14px;background:#FFFFFF;padding:10px;box-shadow:0 6px 20px rgba(36,64,76,.12)"><figcaption style="font-size:15px;font-weight:700;color:#24404C">Scan for the calculator</figcaption><a href="assets/qr-calculator.png" download="Kristie-Bruce-calculator-QR.png" style="display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid #345A6B;color:#345A6B;text-decoration:none;font-weight:700;font-size:14px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="M7 10l5 5 5-5"></path><path d="M5 21h14"></path></svg>Download</a></figure>
 </div>
 </div>
 </section>
-<footer class="site-foot" style="background:#1F323B;color:#D5DEE2;font-size:14px;line-height:1.65">
+<footer class="site-foot" style="background:#24404C;color:#D5DEE2;font-size:14px;line-height:1.65">
 <div style="max-width:1240px;margin:0 auto;padding:40px 24px;display:flex;flex-wrap:wrap;gap:28px">
 <div style="flex:1 1 260px"><strong style="font-family:Poppins,sans-serif;font-size:18px;color:#FFFFFF">Kristie Bruce</strong><br>Mortgage Specialist<br><a href="#" data-ph="tel"><span data-ph="num">my cell</span></a> · <a href="mailto:processor@hmsloan.com">processor@hmsloan.com</a><br>Mon–Fri 9–5 · weekends by appointment<span style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px"><a href="https://www.instagram.com/homemortgagesolutionstn/" target="_blank" rel="noopener" aria-label="Home Mortgage Solutions on Instagram (opens in a new tab)" style="display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1.5px solid rgba(255,255,255,.45);border-radius:999px;color:#FFFFFF;font-weight:600;text-decoration:none">Instagram</a></span></div>
 <div style="flex:1 1 260px">Home Mortgage Solutions, LLC<br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Home+Mortgage+Solutions+LLC,+31+Mouse+Creek+Rd+NW,+Cleveland,+TN+37312&amp;destination_place_id=ChIJXSkHWTkpXogRoGsXeG-dumQ" target="_blank" rel="noopener" title="Get directions">31 Mouse Creek Road NW, Cleveland, TN 37312</a><br>Office <a href="tel:+14233398086,4">423-339-8086 ext. 4</a> · <a href="https://hmsloan.com">hmsloan.com</a></div>
@@ -370,10 +370,10 @@ a{color:#E0DA82}a:hover{color:#F2EEB8}
 </div>
 </div>
 </footer>
-<nav class="mbar" aria-label="Quick contact" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px max(12px, calc(env(safe-area-inset-left,0px) + 10px)) calc(12px + env(safe-area-inset-bottom,0px)) max(12px, calc(env(safe-area-inset-right,0px) + 10px));background:#1F323B;box-shadow:0 -6px 20px rgba(0,0,0,.25)">
+<nav class="mbar" aria-label="Quick contact" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:8px;padding:10px max(12px, calc(env(safe-area-inset-left,0px) + 10px)) calc(12px + env(safe-area-inset-bottom,0px)) max(12px, calc(env(safe-area-inset-right,0px) + 10px));background:#24404C;box-shadow:0 -6px 20px rgba(0,0,0,.25)">
 <a href="#" data-ph="tel" aria-label="Call Kristie at the office" style="flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;border-radius:12px;text-decoration:none;font-family:Poppins,sans-serif;font-weight:600;font-size:13px;color:#FFFFFF;border:1.5px solid rgba(255,255,255,.5);"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a>
 <a href="kristie-bruce.vcf" download="Kristie Bruce.vcf" aria-label="Add Kristie to contacts" style="flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;border-radius:12px;text-decoration:none;font-family:Poppins,sans-serif;font-weight:600;font-size:13px;color:#FFFFFF;border:1.5px solid rgba(255,255,255,.5);"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="8" r="4"/><path d="M3 21c0-4 3-6 7-6 1.5 0 2.9.3 4 .9"/><path d="M19 14v6M16 17h6"/></svg>Save</a>
-<a class="mbar-apply" href="https://kristiebruce.zipforhome.com/LoanApplication/Contact?IsStart=Y" style="flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;border-radius:12px;text-decoration:none;font-family:Poppins,sans-serif;font-weight:600;font-size:13px;background:#E0DA82;color:#1F323B;font-weight:700"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>Apply</a>
+<a class="mbar-apply" href="https://kristiebruce.zipforhome.com/LoanApplication/Contact?IsStart=Y" style="flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;border-radius:12px;text-decoration:none;font-family:Poppins,sans-serif;font-weight:600;font-size:13px;background:#E0DA82;color:#24404C;font-weight:700"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>Apply</a>
 </nav>
 </div>
 <nav class="fpill" id="fpill" aria-label="Jump to a section">
@@ -549,7 +549,7 @@ document.querySelectorAll('[data-goal]').forEach(function (a) {
   });
 });
 </script>
-<style>.sent{grid-column:1/-1;flex:1 1 460px;background:#FFFFFF;color:#2E3A40;border-radius:20px;padding:32px 28px;outline:none}.sent h3{margin:0 0 10px;font-family:Poppins,sans-serif;font-weight:700;font-size:24px;line-height:1.2;color:#1F323B}.sent p{margin:0 0 10px;font-size:17px;line-height:1.5}.sent a{color:#1F323B;font-weight:700}.form-err{grid-column:1/-1;margin:0;color:#A33A2B;font-weight:600}</style>
+<style>.sent{grid-column:1/-1;flex:1 1 460px;background:#FFFFFF;color:#2E3A40;border-radius:20px;padding:32px 28px;outline:none}.sent h3{margin:0 0 10px;font-family:Poppins,sans-serif;font-weight:700;font-size:24px;line-height:1.2;color:#24404C}.sent p{margin:0 0 10px;font-size:17px;line-height:1.5}.sent a{color:#24404C;font-weight:700}.form-err{grid-column:1/-1;margin:0;color:#A33A2B;font-weight:600}</style>
 <script>
 document.querySelectorAll('form[action*="formspree.io"]').forEach(function (f) {
   f.addEventListener('submit', function (e) {
@@ -597,18 +597,18 @@ document.querySelectorAll('form[action*="formspree.io"]').forEach(function (f) {
 });
 </script>
 <style>
-.qapply{display:inline-flex;align-items:center;justify-content:center;min-height:56px;margin:4px 0 6px;padding:0 32px;border-radius:999px;background:#E0DA82;color:#1F323B!important;font-family:Poppins,sans-serif;font-weight:700;font-size:18px;text-decoration:none}
+.qapply{display:inline-flex;align-items:center;justify-content:center;min-height:56px;margin:4px 0 6px;padding:0 32px;border-radius:999px;background:#E0DA82;color:#24404C!important;font-family:Poppins,sans-serif;font-weight:700;font-size:18px;text-decoration:none}
 @media (max-width:640px){.qapply{display:flex;width:100%;box-sizing:border-box;margin-top:18px}.qopen{background:transparent!important;border:1.5px solid rgba(255,255,255,.7)!important;color:#FFFFFF!important;min-height:52px!important;margin-top:12px!important;font-size:17px!important}}
-.sent .sgo{display:flex;align-items:center;justify-content:center;min-height:54px;margin:6px 0 16px;border-radius:999px;background:#1F323B;color:#FFFFFF!important;font-family:Poppins,sans-serif;font-weight:700;font-size:17px;text-decoration:none}
+.sent .sgo{display:flex;align-items:center;justify-content:center;min-height:54px;margin:6px 0 16px;border-radius:999px;background:#24404C;color:#FFFFFF!important;font-family:Poppins,sans-serif;font-weight:700;font-size:17px;text-decoration:none}
 .psheet{font-family:'Source Sans 3',sans-serif;border:0;padding:28px 24px calc(24px + env(safe-area-inset-bottom,0px));color:#2E3A40;background:#FFFFFF;box-sizing:border-box;width:100%;max-width:100%;margin:auto 0 0;border-radius:22px 22px 0 0}
 .psheet::backdrop{background:rgba(20,35,42,.55)}
-.psheet h3{margin:0 44px 8px 0;font-family:Poppins,sans-serif;font-weight:700;font-size:26px;line-height:1.15;color:#1F323B}
+.psheet h3{margin:0 44px 8px 0;font-family:Poppins,sans-serif;font-weight:700;font-size:26px;line-height:1.15;color:#24404C}
 .psheet .pt{margin:0 0 20px;font-size:17px;line-height:1.5;color:#546E7A}
 .psheet .pgo,.psheet .pask{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:999px;font-family:Poppins,sans-serif;font-weight:700;font-size:18px;text-decoration:none}
-.psheet .pgo{background:#E0DA82;color:#1F323B}
-.psheet .pask{margin-top:10px;min-height:52px;font-size:17px;border:1.5px solid #2E4651;color:#2E4651}
-.psheet .pcall{margin:16px 0 0;text-align:center;font-size:16px}.psheet .pcall a{color:#1F323B;font-weight:700}
-.psheet .px{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;border-radius:50%;background:#F0F3F4;color:#1F323B;font-size:26px;line-height:1;cursor:pointer}
+.psheet .pgo{background:#E0DA82;color:#24404C}
+.psheet .pask{margin-top:10px;min-height:52px;font-size:17px;border:1.5px solid #345A6B;color:#345A6B}
+.psheet .pcall{margin:16px 0 0;text-align:center;font-size:16px}.psheet .pcall a{color:#24404C;font-weight:700}
+.psheet .px{position:absolute;top:14px;right:14px;width:44px;height:44px;border:0;border-radius:50%;background:#F0F3F4;color:#24404C;font-size:26px;line-height:1;cursor:pointer}
 @media (max-width:640px){.art-hero .hero-text{padding-bottom:100px!important}}
 @media (min-width:641px){.psheet{margin:auto;max-width:460px;border-radius:22px;padding:32px}}
 </style>
@@ -657,8 +657,8 @@ document.querySelectorAll('form[action*="formspree.io"]').forEach(function (f) {
   var android = /Android/i.test(navigator.userAgent);
   if ((!ios && !android) || !window.HTMLDialogElement) return;
   var steps = ios
-    ? 'Your iPhone will show my contact card next. <strong style="color:#1F323B">Scroll down and tap Create New Contact</strong> to save it. The check mark at the top only closes the card without saving.'
-    : 'Your phone will download my contact card. <strong style="color:#1F323B">Tap Open when it appears at the bottom of the screen</strong>, then save it to your contacts. If it disappears, open it from your Downloads.';
+    ? 'Your iPhone will show my contact card next. <strong style="color:#24404C">Scroll down and tap Create New Contact</strong> to save it. The check mark at the top only closes the card without saving.'
+    : 'Your phone will download my contact card. <strong style="color:#24404C">Tap Open when it appears at the bottom of the screen</strong>, then save it to your contacts. If it disappears, open it from your Downloads.';
   var d = document.createElement('dialog'); d.className = 'psheet'; d.setAttribute('aria-labelledby', 'vcTitle');
   d.innerHTML = '<button type="button" class="px" aria-label="Close">&times;</button><h3 id="vcTitle">Add Kristie to contacts</h3>' +
     '<p class="pt">' + steps + '</p>' +
